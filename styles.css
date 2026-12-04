@@ -1,9 +1,73 @@
 /* CSS by Rebecca Mosqueda */
-/* Color Palette (enter here) */
+/* Color Palette 
+ coral red=#D73220
+ pearl=#F9ECE5
+ brick=#68150A
+ water blue=#0B78B3
+ dark violet=#1F0062
+*/
 
-/* GOLBAL (base) MOBILE FIRST */
-body{
-    font-family: 'Roboto', sans-serif;
-    color: #333;
-    background-color: lavender; 
+/* GLOBAL (base) MOBILE FIRST */
+body {
+    font-family: monospace, sans-serif;
+    color: #F9ECE5;
+    background-color: #0B78B3; 
+    display: grid; 
+    grid-template-columns: 1fr;
+}
+
+header {
+    background-color: #1F0062;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 17px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+}    
+
+nav a {
+    text-decoration: none;
+    background-color: #1F0062;
+    color: #F9ECE5;
+    padding: 0.5rem 1rem;
+    font-size: 1em;
+    text-transform: uppercase;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #68150A;
+    color: #F9ECE5;
+}
+
+main {}
+
+footer {
+    background-color: #68150A;
+    color: #F9ECE5;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+@media screen and (min-width: 800px) {
+    body {
+        grid-template-columns: 1fr 3fr;
+    }
+
+    header, nav, footer {
+        grid-column: 1 / -1;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: space-around;
+        padding: 2rem;
+    }
+
 }
