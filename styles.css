@@ -1,6 +1,6 @@
 /* CSS by Rebecca Mosqueda */
 /* Color Palette 
- coral red=#D73220
+
  pearl=#F9ECE5
  brick=#68150A
  water blue=#0B78B3
@@ -91,8 +91,8 @@ img {
 
 .card img {
     display: block;
-    margin: 0;
-    max-width: 100%;
+    margin: 1 rem auto;
+    max-width: 80%;
     height: auto;
 }
 
