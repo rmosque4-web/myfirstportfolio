@@ -14,50 +14,99 @@ body {
     background-color: #0B78B3; 
     display: grid; 
     grid-template-columns: 1fr;
+    margin: 0;
 }
 
 header {
     background-color: #1F0062;
     text-align: center;
     padding: 1rem;
-    border-radius: 17px;
+    color: #F9ECE5;
 }
 
+header h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+header p {
+   font-size: 1rem;
+}
+
+nav {
+    background-color: #68150A;
+    padding: 1rem;
+}
 nav ul {
     list-style: none;
-    padding: 1rem;
-    margin: 1rem;
     text-align: center;
 }    
 
 nav a {
     text-decoration: none;
-    background-color: #1F0062;
     color: #F9ECE5;
-    padding: 0.5rem 1rem;
-    font-size: 1em;
+    margin: 0.5rem;
     text-transform: uppercase;
     display: block;
+    background-color: #68150A;
 }
 
 nav a:hover {
+    background-color: #1F0062;
+    color: #F9ECE5;
+    padding: 0.5rem;
+}
+
+main {
+    text-align: center;
+    padding: 2rem;
+}
+
+main a {
+    display: inline-block;
+    color:#F9ECE5;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.5rem;
+    background-color: #0B78B3;
+}
+
+main a:hover {
     background-color: #68150A;
     color: #F9ECE5;
 }
 
-main {}
+section {
+    margin-bottom: 2rem;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.card-row section {
+    background-color:#1F0062;
+    padding: 3rem;
+    border: 3px dashed #F9ECE5;
+}
+
+img {
+    display: block;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    max-width: 100%;
+}
 
 footer {
-    background-color: #68150A;
+    background-color: #1F0062;
     color: #F9ECE5;
     text-align: center;
-    padding: 1rem;
-    margin-top: 1rem;
+    padding: 2rem;
 }
 
 @media screen and (min-width: 800px) {
     body {
-        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 1fr 1fr;
+        display: grid;
     }
 
     header, nav, footer {
@@ -67,7 +116,18 @@ footer {
     nav ul {
         display: flex;
         justify-content: space-around;
-        padding: 2rem;
+        padding: 1rem;
     }
 
+    .card-row {
+        flex-direction: row;
+        display: flex;
+        gap: 1rem;
+    }
+
+    .card { 
+        width: 100%;
+    }
 }
+
+    
