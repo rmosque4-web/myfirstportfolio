@@ -110,7 +110,7 @@ footer {
     padding: 2rem;
 }
 
-@media screen and (min-width: 800px) {
+@media screen and (min-width: 705px) {
     body {
         grid-template-rows: 1fr 1fr;
         display: grid;
@@ -130,9 +130,5 @@ footer {
         flex-direction: row;
         display: flex;
         gap: 1rem;
-    }
-
-    .card { 
-        width: 100%;
     }
 }
