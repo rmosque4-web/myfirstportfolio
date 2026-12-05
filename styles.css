@@ -96,6 +96,13 @@ img {
     height: auto;
 }
 
+#about img{
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+
+}
+
 footer {
     background-color: #1F0062;
     color: #F9ECE5;
@@ -129,5 +136,3 @@ footer {
         width: 100%;
     }
 }
-
-    
